@@ -46,7 +46,7 @@ From the repo's folder, with `pip install bpy` (5.3). Each script writes its fil
 | 926-186, 926-187, 918-361 (left), 918-365 (right) | Dorman's catalog |
 | SCT 57100 | Dealer listings for the 2013 to 2016 F-150 3.5L |
 
-Where the manual gives more than one value, the parts show:
+Where the manual gives more than one value, the jobs use:
 
 - **Transmission crossmember, its four nuts:** 66 ft-lb, as in the turbocharger, exhaust, transmission and transfer case chapters, and marked. The body chapter says 76.
 - **Skid plate:** 30 ft-lb, as in the turbocharger and transmission chapters, and marked. The front suspension chapter says 35, and the steering chapter 18 for every F-150 but the Raptor.
@@ -57,7 +57,10 @@ Where the manual gives more than one value, the parts show:
 
 - All curves of the body, the lamps, the grille, the seats and the dash.
 - The places of all parts in the engine bay and below. Sides, neighbors, bolt counts and the way lines run follow the manual. Distances don't.
+- The size of bolt heads that no source names. Their sockets carry a `?`.
 - The frame's section and the exact places of the cab mounts along it.
+
+Small things run a little into each other in the model, mostly bolts beside the turbochargers and pipes in their clamps. `moves.mjs` lists them. They are accepted in `checks/known.json`, with a few step texts that scroll a little.
 
 ## Not confirmed
 
@@ -67,3 +70,5 @@ These carry `'check'` in the app:
 - **Torques of the crossmember and the skid plate:** see above.
 - **RT-1255, WIX 57502XP, WR-6135, AA5Z-00815-C:** no maker's page found that names this truck.
 - **MAHLE MS19921:** the engine isn't named on the pages found. BD's kit brings gaskets of its own.
+
+No job was tried on a truck.
