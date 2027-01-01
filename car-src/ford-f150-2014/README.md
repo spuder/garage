@@ -40,6 +40,7 @@ From the repo's folder, with `pip install bpy` (5.3). Each script writes its fil
 | Starter, battery terminals and grounds, steering shaft bolt | Manual, Starting System, Battery, and Steering Column |
 | Cab bolts 85 ft-lb, radiator support bolts 59 ft-lb, eight in all, thread locker TA-25 | Manual, Body System, Full Frame & Body Mounting |
 | Wheel nuts 150 ft-lb, jacking points | Manual, Wheels & Tires, and Jacking and Lifting |
+| Reaching the turbocharger coolant fittings from above | Manual, and a public video (`TylRIIsOlUU`) |
 | BD 1043001: 11 studs M8 x 1.25 x 40 each side, 106 in-lb, nuts 168 and then 216 in-lb, gaskets in the kit | BD Diesel, installation instructions I-00482 |
 | BRPV-23 (DL3Z-2A451-B), SP-580-X (CYFS-12Y-T4X) | ford.com parts pages |
 | PW-569 (ER3Z-8501-C) | Ford dealers' parts catalogs: the 3.5L turbo of the 2011 to 2016 F-150. They list PW-574 (HL3Z-8501-A) for the 2017 and 2018 engine |

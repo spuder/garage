@@ -2,7 +2,8 @@
 export default {
   vacuumPump: {
     name: 'Brake vacuum pump', area: 'bay', files: ['vacuum', 'engine'], part: 'vacuumPump', parts: ['vacuumPump', 'vacuumPumpGasket'], view: { from: [-6.5, 15, -7.5], at: [-1.5, 9.6, -3.8] },
-    procedures: ['parkTruck', 'checkBooster', 'engineCoverOff', 'raiseFront', 'wheelWellOpenRight', 'vacuumPumpOff', 'vacuumPumpOn', 'wheelWellCloseRight', 'lowerFront', 'engineCoverOn', 'testBrakes'], was: { vacuumPump: [-1.46, 9.72, -3.82] },
+    procedures: ['parkTruck', 'checkBooster', 'engineCoverOff', 'raiseFront', 'wheelWellOpenRight', 'vacuumPumpOff', 'vacuumPumpOn', 'wheelWellCloseRight', 'lowerFront', 'engineCoverOn', 'testBrakes'],
+    related: [['turboCoolantLines', 'The coolant fitting of the right turbocharger sits next to this pump. Look at it while the pump is off.']], was: { vacuumPump: [-1.46, 9.72, -3.82] },
   },
   sparkPlugs: {
     name: 'Spark plugs and coil boots', area: 'bay', files: ['engine'], part: 'sparkPlugsLeft', parts: ['sparkPlugsLeft', 'sparkPlugsRight', 'coilBootsLeft', 'coilBootsRight'], view: { from: [8.5, 15, 3.5], at: [2, 9.7, -1.6] },
