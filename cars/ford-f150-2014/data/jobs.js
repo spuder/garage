@@ -2,5 +2,6 @@
 import turbos from './turbos/jobs.js';
 import cooling from './cooling/jobs.js';
 import service from './service/jobs.js';
+import cab from './cab/jobs.js';
 
-export default { ...turbos, ...cooling, ...service };
+export default { ...turbos, ...cooling, ...service, ...cab };
